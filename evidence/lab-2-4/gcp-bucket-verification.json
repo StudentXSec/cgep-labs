@@ -1,0 +1,29 @@
+{
+  "creation_time": "2026-12-08T16:30:45+0000",
+  "default_kms_key": "projects/studentxsecurity-cgep-labs/locations/us-central1/keyRings/dev-data-studentxsec-ring/cryptoKeys/dev-data-studentxsec-key",
+  "default_storage_class": "STANDARD",
+  "generation": 1796747445535808290,
+  "labels": {
+    "compliance_scope": "cge-p-lab",
+    "environment": "dev",
+    "managed_by": "terraform",
+    "project": "cgep-lab"
+  },
+  "location": "US-CENTRAL1",
+  "location_type": "region",
+  "metageneration": 1,
+  "name": "cgep-lab-dev-dev-data-studentxsec",
+  "public_access_prevention": "enforced",
+  "retention_policy": {
+    "effectiveTime": "2026-12-08T16:30:45.637000+00:00",
+    "retentionPeriod": "2592000"
+  },
+  "soft_delete_policy": {
+    "effectiveTime": "2026-12-08T16:30:45.637000+00:00",
+    "retentionDurationSeconds": "604800"
+  },
+  "storage_url": "gs://cgep-lab-dev-dev-data-studentxsec/",
+  "uniform_bucket_level_access": true,
+  "update_time": "2026-12-08T16:30:45+0000",
+  "versioning_enabled": true
+}

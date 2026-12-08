@@ -1,0 +1,20 @@
+{
+  "createTime": "2026-12-08T16:30:39.635145496Z",
+  "destroyScheduledDuration": "2592000s",
+  "name": "projects/studentxsecurity-cgep-labs/locations/us-central1/keyRings/dev-data-studentxsec-ring/cryptoKeys/dev-data-studentxsec-key",
+  "nextRotationTime": "2027-03-08T16:30:39.490032Z",
+  "primary": {
+    "algorithm": "GOOGLE_SYMMETRIC_ENCRYPTION",
+    "createTime": "2026-12-08T16:30:39.635145496Z",
+    "generateTime": "2026-12-08T16:30:39.635145496Z",
+    "name": "projects/studentxsecurity-cgep-labs/locations/us-central1/keyRings/dev-data-studentxsec-ring/cryptoKeys/dev-data-studentxsec-key/cryptoKeyVersions/1",
+    "protectionLevel": "SOFTWARE",
+    "state": "ENABLED"
+  },
+  "purpose": "ENCRYPT_DECRYPT",
+  "rotationPeriod": "7776000s",
+  "versionTemplate": {
+    "algorithm": "GOOGLE_SYMMETRIC_ENCRYPTION",
+    "protectionLevel": "SOFTWARE"
+  }
+}
